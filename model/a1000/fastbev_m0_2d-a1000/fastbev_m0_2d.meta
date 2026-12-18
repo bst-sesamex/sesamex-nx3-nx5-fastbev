@@ -1,0 +1,148 @@
+{
+  "name": "fastbev_m0_2d",
+  "comp_version": "8.3.1-de1720ad",
+  "device": "A1000B0",
+  "meta_fmt_ver": 0.5,
+  "net_fw_commitid": "288cecf4",
+  "model_uid": 262814272,
+  "has_edp_gemm": "Y",
+  "dsp_op": "Y",
+  "net_batch_size": 1,
+  "in_tensors": {
+    "num": 1,
+    "tensor_0": {
+      "name": "rf_000_DMA_IN_000_ts",
+      "tensor_name": "input.1",
+      "merged_from_children": false,
+      "children_tensors": [],
+      "children_tensor_ch_nums": [],
+      "dequant_scale_num": 1,
+      "dequant_scale": [
+        0.0625
+      ],
+      "ctype": "DEFAULT",
+      "dorder": "DWH",
+      "dim_len": 4,
+      "dtype": "INT8",
+      "Dim": {
+        "size": [
+          3,
+          704,
+          256,
+          1
+        ],
+        "pitch": [
+          16,
+          704,
+          256,
+          1
+        ]
+      }
+    }
+  },
+  "out_tensors": {
+    "num": 1,
+    "tensor_0": {
+      "name": "rf_030_CONV_002_ts",
+      "tensor_name": "359",
+      "merged_from_children": false,
+      "children_tensors": [],
+      "children_tensor_ch_nums": [],
+      "dequant_scale_num": 64,
+      "dequant_scale": [
+        0.0625,
+        0.0625,
+        0.03125,
+        0.015625,
+        0.03125,
+        0.03125,
+        0.03125,
+        0.03125,
+        0.03125,
+        0.03125,
+        0.03125,
+        0.015625,
+        0.015625,
+        0.03125,
+        0.03125,
+        0.015625,
+        0.03125,
+        0.03125,
+        0.03125,
+        0.015625,
+        0.03125,
+        0.03125,
+        0.03125,
+        0.03125,
+        0.03125,
+        0.03125,
+        0.03125,
+        0.015625,
+        0.03125,
+        0.03125,
+        0.03125,
+        0.03125,
+        0.03125,
+        0.03125,
+        0.015625,
+        0.03125,
+        0.03125,
+        0.03125,
+        0.03125,
+        0.03125,
+        0.03125,
+        0.03125,
+        0.03125,
+        0.03125,
+        0.015625,
+        0.03125,
+        0.03125,
+        0.03125,
+        0.015625,
+        0.0625,
+        0.03125,
+        0.03125,
+        0.03125,
+        0.015625,
+        0.03125,
+        0.03125,
+        0.03125,
+        0.03125,
+        0.03125,
+        0.015625,
+        0.03125,
+        0.03125,
+        0.03125,
+        0.015625
+      ],
+      "ctype": "DEFAULT",
+      "dorder": "DWH",
+      "dim_len": 4,
+      "dtype": "INT8",
+      "Dim": {
+        "size": [
+          64,
+          176,
+          64,
+          1
+        ],
+        "pitch": [
+          64,
+          176,
+          64,
+          1
+        ]
+      }
+    }
+  },
+  "activation": {
+    "size": 12267520
+  },
+  "weight": {
+    "size": 11606528
+  },
+  "task_num": 23,
+  "dag": {
+    "size": 832
+  }
+}

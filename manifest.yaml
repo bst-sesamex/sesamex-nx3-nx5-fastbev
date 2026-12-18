@@ -1,0 +1,707 @@
+# Model index of this branch: task -> model -> chip -> package directories, with per-file SHA256.
+# Used by tools/zoo.py (list / verify / smoke / bench / chain).
+schema_version: 1
+repo: sesamex-nx3-nx5-fastbev
+platform_group: nx3-nx5
+branch: bstnnx-8.3.1
+bstnnx:
+  version: 8.3.1
+  comp_version: 8.3.1-de1720ad
+runtime:
+  a1000:
+    libbsnnrt: 0.13.0
+    bstnpu: 0.1.5
+    pybsnn: 0.2.0+0.13.0
+    os: 2.1.0_20261117-001338_371859
+  c1200:
+    libbsnnrt: 0.13.0
+    bstnpu: 0.2.3
+    pybsnn: 0.2.0+0.13.0
+    os: V2.1.1_20261210-224245_391612
+license:
+  code: MIT
+  third_party:
+  - component: Model code and weights
+    source: Sense-GVT/Fast-BEV
+    url: https://github.com/Sense-GVT/Fast-BEV
+    license: No license file in the upstream repository
+  - component: Training data
+    source: nuScenes (CC BY-NC-SA 4.0)
+    url: https://www.nuscenes.org/terms-of-use
+    license: CC BY-NC-SA 4.0
+conversion_inputs:
+  included:
+  - path: conversion/assets/fastbev_m0_2d/fastbev_m0_2d.onnx
+    size: 46134234
+    sha256: 700cb6eaae12b29156d5fa75ba39e1f01a1794c27239a5903e62b62d6dbe2834
+  - path: conversion/assets/fastbev_m0_3d/fastbev_m0_3d.onnx
+    size: 15644543
+    sha256: de6581bf74792cc34b9d7302e0424e85769559d98c1bb97fcd330fab790cb88c
+  - path: conversion/assets/fastbev_m1_2d/fastbev_m1_2d.onnx
+    size: 46134234
+    sha256: e1b026b68635fdc954b27de04381be5c116e1f4408d6c0218033f966cdf6549c
+  - path: conversion/assets/fastbev_m1_3d/fastbev_m1_3d.onnx
+    size: 15644543
+    sha256: 516e9f58ea7e58a618ea11afa55b478e992df5775e79e63c2d40d845a1edc30d
+  - path: conversion/assets/fastbev_m2_2d/fastbev_m2_2d.onnx
+    size: 86563816
+    sha256: 613cd4aefd6d249ce4b8034b4f8858a3073c375d83ad8271101b509cc9f9ad09
+  - path: conversion/assets/fastbev_m2_3d/fastbev_m2_3d.onnx
+    size: 29684399
+    sha256: 59a6d8bd3df34e7dcbb74adb277c29359aedeb469a5f21c56ca69ebf02b776d4
+  - path: conversion/assets/fastbev_m4_2d/fastbev_m4_2d.onnx
+    size: 96132801
+    sha256: ca9643433cf872e9bd065c8d50dbad442356aa021b7e041153a14459cf18e365
+  - path: conversion/assets/fastbev_m4_3d/fastbev_m4_3d.onnx
+    size: 59193914
+    sha256: c4aebdd4de575df0217e98772760106d0ce4c49b31b00cf9dde20c92dc868076
+  - path: conversion/assets/fastbev_m5_2d/fastbev_m5_2d.onnx
+    size: 96132868
+    sha256: 0b0e3be266f76847fb9a52434f63b7c0c2663b48e1a33e240063649e8989c4a8
+  - path: conversion/assets/fastbev_m5_3d/fastbev_m5_3d.onnx
+    size: 59193914
+    sha256: 6205060b70eb2b3fc224da653010d4a0982a0032e79a6f718bc175db32dce099
+  not_included: []
+tasks:
+  bev3d:
+  - fastbev_m0
+  - fastbev_m1
+  - fastbev_m2
+  - fastbev_m4
+  - fastbev_m5
+models:
+  fastbev_m0:
+    task: bev3d
+    chips:
+      a1000:
+        parts:
+        - package: fastbev_m0_2d-a1000
+          stage: 2d
+          path: model/a1000/fastbev_m0_2d-a1000
+          config: conversion/configs/a1000/fastbev_m0_2d-a1000/bev3d.yaml
+          benchmark: benchmarks/a1000/fastbev_m0_2d-a1000/bev3d.md
+          model_uid: 262814272
+          inputs:
+          - name: input.1
+            shape:
+            - 1
+            - 3
+            - 256
+            - 704
+            dtype: INT8
+            ctype: DEFAULT
+            dorder: DWH
+            pitch:
+            - 16
+            - 704
+            - 256
+            - 1
+          n_outputs: 1
+          size: 11632739
+          files:
+            fastbev_m0_2d.ModelGraph.bin: a56fbbbc51c831ab6c725d0dcea34e3a51745be59fe4c3e48b9b08c787c275b4
+            fastbev_m0_2d.ModelGraph.bin.txt: d080574d3704aa6bfc429c7e371f3308999660506d571e6d07da67157a6ff285
+            fastbev_m0_2d.meta: a001add05d5ed6c62e3e3d643bffb9f00fc08e0d2e2e4b97fcbb6d3e15a830c4
+            fastbev_m0_2d.sdag.bin: 6ff893e7a802a19f082ebc1b6f3d6fa9e00a2f447f6c0bad7ddc4a1112368e36
+            weights.bin: 4d395ad3738637a7f4247e6b8f8f721d8ddf72fffd93dc2a6a90d93601988e3d
+          board_status: supported
+        - package: fastbev_m0_3d-a1000
+          stage: 3d
+          path: model/a1000/fastbev_m0_3d-a1000
+          config: conversion/configs/a1000/fastbev_m0_3d-a1000/bev3d.yaml
+          benchmark: benchmarks/a1000/fastbev_m0_3d-a1000/bev3d.md
+          model_uid: 2701576195
+          inputs:
+          - name: input.1
+            shape:
+            - 1
+            - 1024
+            - 200
+            - 200
+            dtype: INT8
+            ctype: DEFAULT
+            dorder: DWH
+            pitch:
+            - 1024
+            - 200
+            - 200
+            - 1
+          n_outputs: 1
+          size: 3973274
+          files:
+            fastbev_m0_3d.ModelGraph.bin: bfad4020b9e4489129fac7775a1e6af2d8dad6419671103a7db2712247825c08
+            fastbev_m0_3d.ModelGraph.bin.txt: f9f55ecc3dc81ac44e66051fa8c3a246cb6d36961e4ed7f5a3b3e3d8443b4bd5
+            fastbev_m0_3d.meta: e25508c171dc5a834a3a3c7f0e85cc3a397eeb26cbaa9682356048d04d94eff8
+            fastbev_m0_3d.sdag.bin: 4d95bd3134261761a7fff03a1847c4330ada98e0568fda6acb4eed4a15783601
+            weights.bin: b18a54b2824791f5d252874d2e07309a1bc601688ecb683fa4a512b18718373d
+          board_status: supported
+      c1200:
+        parts:
+        - package: fastbev_m0_2d-c1200
+          stage: 2d
+          path: model/c1200/fastbev_m0_2d-c1200
+          config: conversion/configs/c1200/fastbev_m0_2d-c1200/bev3d.yaml
+          benchmark: benchmarks/c1200/fastbev_m0_2d-c1200/bev3d.md
+          model_uid: 2609755510
+          inputs:
+          - name: input.1
+            shape:
+            - 1
+            - 3
+            - 256
+            - 704
+            dtype: INT8
+            ctype: DEFAULT
+            dorder: DWH
+            pitch:
+            - 16
+            - 704
+            - 256
+            - 1
+          n_outputs: 1
+          size: 11632738
+          files:
+            fastbev_m0_2d.ModelGraph.bin: a56fbbbc51c831ab6c725d0dcea34e3a51745be59fe4c3e48b9b08c787c275b4
+            fastbev_m0_2d.ModelGraph.bin.txt: d080574d3704aa6bfc429c7e371f3308999660506d571e6d07da67157a6ff285
+            fastbev_m0_2d.meta: fa66e07af405b9fa4bd3e93dabb2c0d0884711506ad5ae3814428a3db080c23e
+            fastbev_m0_2d.sdag.bin: 89cee59ed208ec1e0779d8f11f2d52dd3eba8779649d9de81cf5422ae5e2ed33
+            weights.bin: 2e7d8129dd46eb85bb66aa96c1c1e597f0e9c8be0896cc5c0f06858d1c24770b
+          board_status: supported
+        - package: fastbev_m0_3d-c1200
+          stage: 3d
+          path: model/c1200/fastbev_m0_3d-c1200
+          config: conversion/configs/c1200/fastbev_m0_3d-c1200/bev3d.yaml
+          benchmark: benchmarks/c1200/fastbev_m0_3d-c1200/bev3d.md
+          model_uid: 3695747231
+          inputs:
+          - name: input.1
+            shape:
+            - 1
+            - 1024
+            - 200
+            - 200
+            dtype: INT8
+            ctype: DEFAULT
+            dorder: DWH
+            pitch:
+            - 1024
+            - 200
+            - 200
+            - 1
+          n_outputs: 1
+          size: 3973272
+          files:
+            fastbev_m0_3d.ModelGraph.bin: bfad4020b9e4489129fac7775a1e6af2d8dad6419671103a7db2712247825c08
+            fastbev_m0_3d.ModelGraph.bin.txt: f9f55ecc3dc81ac44e66051fa8c3a246cb6d36961e4ed7f5a3b3e3d8443b4bd5
+            fastbev_m0_3d.meta: d403feeb9df7bf1ab45e8179f1e1f8fbbfce9651c33614878271c0b5c4a90ece
+            fastbev_m0_3d.sdag.bin: 9a1f5c203f039905a346457a4037fd9fa20a5c7bbc0676e1d84833376808a78c
+            weights.bin: 42d821840b8d100186d647a8e59f02fa45156d4c6b31a1c9861983aae1b05b34
+          board_status: supported
+  fastbev_m1:
+    task: bev3d
+    chips:
+      a1000:
+        parts:
+        - package: fastbev_m1_2d-a1000
+          stage: 2d
+          path: model/a1000/fastbev_m1_2d-a1000
+          config: conversion/configs/a1000/fastbev_m1_2d-a1000/bev3d.yaml
+          benchmark: benchmarks/a1000/fastbev_m1_2d-a1000/bev3d.md
+          model_uid: 3441930115
+          inputs:
+          - name: input.1
+            shape:
+            - 1
+            - 3
+            - 320
+            - 880
+            dtype: INT8
+            ctype: DEFAULT
+            dorder: DWH
+            pitch:
+            - 16
+            - 880
+            - 320
+            - 1
+          n_outputs: 1
+          size: 11642574
+          files:
+            fastbev_m1_2d.ModelGraph.bin: d0318e2057b929f036636dbb027c3812a0141f2fb28f2ad795aad309a43e8691
+            fastbev_m1_2d.ModelGraph.bin.txt: 5a53625c3e0cd45267bf06573258a41ed5c3f44f2a80ddc854fbd3881b5b107e
+            fastbev_m1_2d.meta: ddcf34c0b6f5fe332970d5cbce1095ee0aa31d69c3421600e166be1e35ce63e9
+            fastbev_m1_2d.sdag.bin: ad3704b24f8f216dbbc08d9f391fb7f9993ed96b9965a6bd36759b9ff16ea7f4
+            weights.bin: 916f278818bb4661d2785ba8d27a61e7dddd94a74f264249682ad15dd694b7d5
+          board_status: supported
+        - package: fastbev_m1_3d-a1000
+          stage: 3d
+          path: model/a1000/fastbev_m1_3d-a1000
+          config: conversion/configs/a1000/fastbev_m1_3d-a1000/bev3d.yaml
+          benchmark: benchmarks/a1000/fastbev_m1_3d-a1000/bev3d.md
+          model_uid: 2701576195
+          inputs:
+          - name: input.1
+            shape:
+            - 1
+            - 1024
+            - 200
+            - 200
+            dtype: INT8
+            ctype: DEFAULT
+            dorder: DWH
+            pitch:
+            - 1024
+            - 200
+            - 200
+            - 1
+          n_outputs: 1
+          size: 3973262
+          files:
+            fastbev_m1_3d.ModelGraph.bin: bfad4020b9e4489129fac7775a1e6af2d8dad6419671103a7db2712247825c08
+            fastbev_m1_3d.ModelGraph.bin.txt: f9f55ecc3dc81ac44e66051fa8c3a246cb6d36961e4ed7f5a3b3e3d8443b4bd5
+            fastbev_m1_3d.meta: f1f4e51da84dba727812ec6b8edef96720c6a801a1c18cf4ea56ba940ea3397e
+            fastbev_m1_3d.sdag.bin: 4d95bd3134261761a7fff03a1847c4330ada98e0568fda6acb4eed4a15783601
+            weights.bin: d27f3997bd8860b82b9665c97bd404531252c22f46d7cb4176e6a48cbd242461
+          board_status: supported
+      c1200:
+        parts:
+        - package: fastbev_m1_2d-c1200
+          stage: 2d
+          path: model/c1200/fastbev_m1_2d-c1200
+          config: conversion/configs/c1200/fastbev_m1_2d-c1200/bev3d.yaml
+          benchmark: benchmarks/c1200/fastbev_m1_2d-c1200/bev3d.md
+          model_uid: 2794363174
+          inputs:
+          - name: input.1
+            shape:
+            - 1
+            - 3
+            - 320
+            - 880
+            dtype: INT8
+            ctype: DEFAULT
+            dorder: DWH
+            pitch:
+            - 16
+            - 880
+            - 320
+            - 1
+          n_outputs: 1
+          size: 11636171
+          files:
+            fastbev_m1_2d.ModelGraph.bin: d0318e2057b929f036636dbb027c3812a0141f2fb28f2ad795aad309a43e8691
+            fastbev_m1_2d.ModelGraph.bin.txt: 5a53625c3e0cd45267bf06573258a41ed5c3f44f2a80ddc854fbd3881b5b107e
+            fastbev_m1_2d.meta: 531cdd8eded8b8438671b743989788d343f462f1e7d32c4f5954838a2c1bef14
+            fastbev_m1_2d.sdag.bin: 9e3d474bf0b2efd72fce0f20ef55acc796fe2f76343ccb81717baaf5ff5b73d0
+            weights.bin: 77fc1d3f36e916ad19927ab4e110aa820a8239711ed7b025851fde6631c573d3
+          board_status: supported
+        - package: fastbev_m1_3d-c1200
+          stage: 3d
+          path: model/c1200/fastbev_m1_3d-c1200
+          config: conversion/configs/c1200/fastbev_m1_3d-c1200/bev3d.yaml
+          benchmark: benchmarks/c1200/fastbev_m1_3d-c1200/bev3d.md
+          model_uid: 3695747231
+          inputs:
+          - name: input.1
+            shape:
+            - 1
+            - 1024
+            - 200
+            - 200
+            dtype: INT8
+            ctype: DEFAULT
+            dorder: DWH
+            pitch:
+            - 1024
+            - 200
+            - 200
+            - 1
+          n_outputs: 1
+          size: 3973260
+          files:
+            fastbev_m1_3d.ModelGraph.bin: bfad4020b9e4489129fac7775a1e6af2d8dad6419671103a7db2712247825c08
+            fastbev_m1_3d.ModelGraph.bin.txt: f9f55ecc3dc81ac44e66051fa8c3a246cb6d36961e4ed7f5a3b3e3d8443b4bd5
+            fastbev_m1_3d.meta: ef7feea70673e8fa2fb0e85ad5db34690a104067b474227adb4350e73ce1aa57
+            fastbev_m1_3d.sdag.bin: 9a1f5c203f039905a346457a4037fd9fa20a5c7bbc0676e1d84833376808a78c
+            weights.bin: 55af363884721b6b1962830b92e5c1b8dec21cb2584afdb200c4fe97352b326a
+          board_status: supported
+  fastbev_m2:
+    task: bev3d
+    chips:
+      a1000:
+        parts:
+        - package: fastbev_m2_2d-a1000
+          stage: 2d
+          path: model/a1000/fastbev_m2_2d-a1000
+          config: conversion/configs/a1000/fastbev_m2_2d-a1000/bev3d.yaml
+          benchmark: benchmarks/a1000/fastbev_m2_2d-a1000/bev3d.md
+          model_uid: 3367234915
+          inputs:
+          - name: input.1
+            shape:
+            - 1
+            - 3
+            - 256
+            - 704
+            dtype: INT8
+            ctype: DEFAULT
+            dorder: DWH
+            pitch:
+            - 16
+            - 704
+            - 256
+            - 1
+          n_outputs: 1
+          size: 21814863
+          files:
+            fastbev_m2_2d.ModelGraph.bin: 84779fb212ebc11343c7d849f6167075550e6b365f70513e72a358e4e207b230
+            fastbev_m2_2d.ModelGraph.bin.txt: c68519c23d93dd1f08706979618918bb0172ab606f7464b4439e72e73732631a
+            fastbev_m2_2d.meta: a5b094215416b7769546a5f78c336fdb83a9b05e66fd7114163284adebece8a3
+            fastbev_m2_2d.sdag.bin: a710bee2a3a8daa8c6f081c7ed911fdbe7006df0ce481b17430910c5f28d290a
+            weights.bin: cc0862495fd12344b87b3a016166f693a2f4f842b8ca51b897b0171234da5421
+          board_status: supported
+        - package: fastbev_m2_3d-a1000
+          stage: 3d
+          path: model/a1000/fastbev_m2_3d-a1000
+          config: conversion/configs/a1000/fastbev_m2_3d-a1000/bev3d.yaml
+          benchmark: benchmarks/a1000/fastbev_m2_3d-a1000/bev3d.md
+          model_uid: 1645110482
+          inputs:
+          - name: input.1
+            shape:
+            - 1
+            - 1024
+            - 200
+            - 200
+            dtype: INT8
+            ctype: DEFAULT
+            dorder: DWH
+            pitch:
+            - 1024
+            - 200
+            - 200
+            - 1
+          n_outputs: 1
+          size: 7500938
+          files:
+            fastbev_m2_3d.ModelGraph.bin: bfad4020b9e4489129fac7775a1e6af2d8dad6419671103a7db2712247825c08
+            fastbev_m2_3d.ModelGraph.bin.txt: f9f55ecc3dc81ac44e66051fa8c3a246cb6d36961e4ed7f5a3b3e3d8443b4bd5
+            fastbev_m2_3d.meta: fa0a123176016368479299d6e86eda90e70b1e031c8d647bba10cab0ebd3f3f4
+            fastbev_m2_3d.sdag.bin: 4698e909700352af45d207f8811928d4ab8b39849b685dfe87cb22505f526f10
+            weights.bin: a543a582f9d461fba1b5364c974cb167b2c7b99ce405509b9046fb03064dba07
+          board_status: supported
+      c1200:
+        parts:
+        - package: fastbev_m2_2d-c1200
+          stage: 2d
+          path: model/c1200/fastbev_m2_2d-c1200
+          config: conversion/configs/c1200/fastbev_m2_2d-c1200/bev3d.yaml
+          benchmark: benchmarks/c1200/fastbev_m2_2d-c1200/bev3d.md
+          model_uid: 3747189741
+          inputs:
+          - name: input.1
+            shape:
+            - 1
+            - 3
+            - 256
+            - 704
+            dtype: INT8
+            ctype: DEFAULT
+            dorder: DWH
+            pitch:
+            - 16
+            - 704
+            - 256
+            - 1
+          n_outputs: 1
+          size: 21810764
+          files:
+            fastbev_m2_2d.ModelGraph.bin: 84779fb212ebc11343c7d849f6167075550e6b365f70513e72a358e4e207b230
+            fastbev_m2_2d.ModelGraph.bin.txt: c68519c23d93dd1f08706979618918bb0172ab606f7464b4439e72e73732631a
+            fastbev_m2_2d.meta: cb35419c4cf4408f50962e40263f222670f64add0b7fe9693924892a522a351c
+            fastbev_m2_2d.sdag.bin: 3af65a5f2ad460f0860362c550056588cf8f5fbf67e4e0dce3a7827d515248d8
+            weights.bin: fcd07c8e5f546c0688a0521883f5cdd20d14dde52e9839fdd8c8e724b65a450f
+          board_status: supported
+        - package: fastbev_m2_3d-c1200
+          stage: 3d
+          path: model/c1200/fastbev_m2_3d-c1200
+          config: conversion/configs/c1200/fastbev_m2_3d-c1200/bev3d.yaml
+          benchmark: benchmarks/c1200/fastbev_m2_3d-c1200/bev3d.md
+          model_uid: 2692442823
+          inputs:
+          - name: input.1
+            shape:
+            - 1
+            - 1024
+            - 200
+            - 200
+            dtype: INT8
+            ctype: DEFAULT
+            dorder: DWH
+            pitch:
+            - 1024
+            - 200
+            - 200
+            - 1
+          n_outputs: 1
+          size: 7500680
+          files:
+            fastbev_m2_3d.ModelGraph.bin: bfad4020b9e4489129fac7775a1e6af2d8dad6419671103a7db2712247825c08
+            fastbev_m2_3d.ModelGraph.bin.txt: f9f55ecc3dc81ac44e66051fa8c3a246cb6d36961e4ed7f5a3b3e3d8443b4bd5
+            fastbev_m2_3d.meta: f7c6d9a9218b86f1a857781c0a26a0875c5bd0fd6e5eafc3038f18695ef04611
+            fastbev_m2_3d.sdag.bin: 40b864281af4ab40c4ba044f9739fedeecda82e07bd92b28cf1969911dab7388
+            weights.bin: 125db3c074b0b7b24ab55cee1c8e02200138131c1fb42b1c9dc735f2345c86c1
+          board_status: supported
+  fastbev_m4:
+    task: bev3d
+    chips:
+      a1000:
+        parts:
+        - package: fastbev_m4_2d-a1000
+          stage: 2d
+          path: model/a1000/fastbev_m4_2d-a1000
+          config: conversion/configs/a1000/fastbev_m4_2d-a1000/bev3d.yaml
+          benchmark: benchmarks/a1000/fastbev_m4_2d-a1000/bev3d.md
+          model_uid: 3814512975
+          inputs:
+          - name: input.1
+            shape:
+            - 1
+            - 3
+            - 320
+            - 880
+            dtype: INT8
+            ctype: DEFAULT
+            dorder: DWH
+            pitch:
+            - 16
+            - 880
+            - 320
+            - 1
+          n_outputs: 1
+          size: 24485533
+          files:
+            fastbev_m4_2d.ModelGraph.bin: d0abf994adc1ab11d977453d189638d65fedafb5ae706cf7b40318f0e506bbb0
+            fastbev_m4_2d.ModelGraph.bin.txt: 9e088cbeb46fa5f74142b0112433a410e7dc811ca2f3bc2f21922f55bfbb6c56
+            fastbev_m4_2d.meta: fa29e217a6d67c9ba2d52db9fd7bbae70704d4aa57add20d3b217c000e15e2fb
+            fastbev_m4_2d.sdag.bin: f64fbc1b10daa0470014ce66b86679fdceda938ef728a5e66547d5d212b9d65e
+            weights.bin: 8f3811311d674ab47c2efd2bd56f9be4604d387f07c2c5586cded349381433bf
+          board_status: supported
+        - package: fastbev_m4_3d-a1000
+          stage: 3d
+          path: model/a1000/fastbev_m4_3d-a1000
+          config: conversion/configs/a1000/fastbev_m4_3d-a1000/bev3d.yaml
+          benchmark: benchmarks/a1000/fastbev_m4_3d-a1000/bev3d.md
+          model_uid: 1235957518
+          inputs:
+          - name: input.1
+            shape:
+            - 1
+            - 1536
+            - 250
+            - 250
+            dtype: INT8
+            ctype: DEFAULT
+            dorder: DWH
+            pitch:
+            - 1536
+            - 250
+            - 250
+            - 1
+          n_outputs: 1
+          size: 14901635
+          files:
+            fastbev_m4_3d.ModelGraph.bin: bfad4020b9e4489129fac7775a1e6af2d8dad6419671103a7db2712247825c08
+            fastbev_m4_3d.ModelGraph.bin.txt: f9f55ecc3dc81ac44e66051fa8c3a246cb6d36961e4ed7f5a3b3e3d8443b4bd5
+            fastbev_m4_3d.meta: dac0925ff4a620b9bad77b72a1b107b86427923f01b1c7936cf27d65056593ae
+            fastbev_m4_3d.sdag.bin: e42020ae4b6600718e774dd8342a1a393798199a0b13ac66a78ff32aa3ccbe3f
+            weights.bin: 9031db0bb9d518ab0891eb3bfa96d4bd4e4cefed4aa0bd326a75dba1934db9f9
+          board_status: supported
+      c1200:
+        parts:
+        - package: fastbev_m4_2d-c1200
+          stage: 2d
+          path: model/c1200/fastbev_m4_2d-c1200
+          config: conversion/configs/c1200/fastbev_m4_2d-c1200/bev3d.yaml
+          benchmark: benchmarks/c1200/fastbev_m4_2d-c1200/bev3d.md
+          model_uid: 3620358752
+          inputs:
+          - name: input.1
+            shape:
+            - 1
+            - 3
+            - 320
+            - 880
+            dtype: INT8
+            ctype: DEFAULT
+            dorder: DWH
+            pitch:
+            - 16
+            - 880
+            - 320
+            - 1
+          n_outputs: 1
+          size: 24485531
+          files:
+            fastbev_m4_2d.ModelGraph.bin: d0abf994adc1ab11d977453d189638d65fedafb5ae706cf7b40318f0e506bbb0
+            fastbev_m4_2d.ModelGraph.bin.txt: 9e088cbeb46fa5f74142b0112433a410e7dc811ca2f3bc2f21922f55bfbb6c56
+            fastbev_m4_2d.meta: f017b060d705596110ee4faa52d794d36cf8656bf968576aa088a177e71bcdb3
+            fastbev_m4_2d.sdag.bin: 7a9f3da460aca6f25fcb0004836c267a5c4677f0f48134341377aba2dd0e54cc
+            weights.bin: 6242d88232bb686228064c941af092570e7f67ab556d3fbaeec415c3e48e69e1
+          board_status: supported
+        - package: fastbev_m4_3d-c1200
+          stage: 3d
+          path: model/c1200/fastbev_m4_3d-c1200
+          config: conversion/configs/c1200/fastbev_m4_3d-c1200/bev3d.yaml
+          benchmark: benchmarks/c1200/fastbev_m4_3d-c1200/bev3d.md
+          model_uid: 3056511666
+          inputs:
+          - name: input.1
+            shape:
+            - 1
+            - 1536
+            - 250
+            - 250
+            dtype: INT8
+            ctype: DEFAULT
+            dorder: DWH
+            pitch:
+            - 1536
+            - 250
+            - 250
+            - 1
+          n_outputs: 1
+          size: 14901377
+          files:
+            fastbev_m4_3d.ModelGraph.bin: bfad4020b9e4489129fac7775a1e6af2d8dad6419671103a7db2712247825c08
+            fastbev_m4_3d.ModelGraph.bin.txt: f9f55ecc3dc81ac44e66051fa8c3a246cb6d36961e4ed7f5a3b3e3d8443b4bd5
+            fastbev_m4_3d.meta: 2f4d5be1a8b1919795af140ea42cd5ce24c34a36277d61b41564e45ac6883281
+            fastbev_m4_3d.sdag.bin: 578804d6a626f010e8459e6babe998c733443fc5abe442edd1ce9aed9513a6bd
+            weights.bin: fc3be76f49ebc52a6db0b451a7bbb1a7dd5f2b4c419a6792446abad357d30b2d
+          board_status: supported
+  fastbev_m5:
+    task: bev3d
+    chips:
+      a1000:
+        parts:
+        - package: fastbev_m5_2d-a1000
+          stage: 2d
+          path: model/a1000/fastbev_m5_2d-a1000
+          config: conversion/configs/a1000/fastbev_m5_2d-a1000/bev3d.yaml
+          benchmark: benchmarks/a1000/fastbev_m5_2d-a1000/bev3d.md
+          model_uid: 2519656947
+          inputs:
+          - name: input.1
+            shape:
+            - 1
+            - 3
+            - 512
+            - 1408
+            dtype: INT8
+            ctype: DEFAULT
+            dorder: DWH
+            pitch:
+            - 16
+            - 1408
+            - 512
+            - 1
+          n_outputs: 1
+          size: 24485993
+          files:
+            fastbev_m5_2d.ModelGraph.bin: cd0ed77a8f92c517bc76c08c453529302f51236e09d4359d3726cfd1ab7f45b2
+            fastbev_m5_2d.ModelGraph.bin.txt: 23a149dd48183c7ddc5edfca6535c2ecd3dc0a96492b51d1d437678e4d04cabd
+            fastbev_m5_2d.meta: aefa332c6255a5e22f7f975805ecc597e822d3f9b8fc331261770294927ecda1
+            fastbev_m5_2d.sdag.bin: e72ee61beea77db1eb2ec9469de263c5aa6e617ab893808c69126010a98ffba6
+            weights.bin: e683d007ab56d5d5a7b505adfa3ba61304dc386b868696c15844573031fca24e
+          board_status: supported
+        - package: fastbev_m5_3d-a1000
+          stage: 3d
+          path: model/a1000/fastbev_m5_3d-a1000
+          config: conversion/configs/a1000/fastbev_m5_3d-a1000/bev3d.yaml
+          benchmark: benchmarks/a1000/fastbev_m5_3d-a1000/bev3d.md
+          model_uid: 1235957518
+          inputs:
+          - name: input.1
+            shape:
+            - 1
+            - 1536
+            - 250
+            - 250
+            dtype: INT8
+            ctype: DEFAULT
+            dorder: DWH
+            pitch:
+            - 1536
+            - 250
+            - 250
+            - 1
+          n_outputs: 1
+          size: 14901574
+          files:
+            fastbev_m5_3d.ModelGraph.bin: bfad4020b9e4489129fac7775a1e6af2d8dad6419671103a7db2712247825c08
+            fastbev_m5_3d.ModelGraph.bin.txt: f9f55ecc3dc81ac44e66051fa8c3a246cb6d36961e4ed7f5a3b3e3d8443b4bd5
+            fastbev_m5_3d.meta: c33c4d8bc369e747e81911f7273bdaa6181f9aebf3d66968d7f2b8480fdf3071
+            fastbev_m5_3d.sdag.bin: e42020ae4b6600718e774dd8342a1a393798199a0b13ac66a78ff32aa3ccbe3f
+            weights.bin: 4e8156dbb5af9b6884830a6421b7c769bc99ebe0118cfb3019cfd7160a85343b
+          board_status: supported
+      c1200:
+        parts:
+        - package: fastbev_m5_2d-c1200
+          stage: 2d
+          path: model/c1200/fastbev_m5_2d-c1200
+          config: conversion/configs/c1200/fastbev_m5_2d-c1200/bev3d.yaml
+          benchmark: benchmarks/c1200/fastbev_m5_2d-c1200/bev3d.md
+          model_uid: 4013980020
+          inputs:
+          - name: input.1
+            shape:
+            - 1
+            - 3
+            - 512
+            - 1408
+            dtype: INT8
+            ctype: DEFAULT
+            dorder: DWH
+            pitch:
+            - 16
+            - 1408
+            - 512
+            - 1
+          n_outputs: 1
+          size: 24485991
+          files:
+            fastbev_m5_2d.ModelGraph.bin: cd0ed77a8f92c517bc76c08c453529302f51236e09d4359d3726cfd1ab7f45b2
+            fastbev_m5_2d.ModelGraph.bin.txt: 23a149dd48183c7ddc5edfca6535c2ecd3dc0a96492b51d1d437678e4d04cabd
+            fastbev_m5_2d.meta: 182915c05626928558ea93a7e33766f4418fa8165415ef9ae55cd39a24be5715
+            fastbev_m5_2d.sdag.bin: 29b617439670f2c63884e4797276a0bdbb0a5550282e7123b1e4619a20d1753d
+            weights.bin: 499b633cfced6dec81d3931847854270f847948cbca65bcc25e609534ed2f396
+          board_status: supported
+        - package: fastbev_m5_3d-c1200
+          stage: 3d
+          path: model/c1200/fastbev_m5_3d-c1200
+          config: conversion/configs/c1200/fastbev_m5_3d-c1200/bev3d.yaml
+          benchmark: benchmarks/c1200/fastbev_m5_3d-c1200/bev3d.md
+          model_uid: 3056511666
+          inputs:
+          - name: input.1
+            shape:
+            - 1
+            - 1536
+            - 250
+            - 250
+            dtype: INT8
+            ctype: DEFAULT
+            dorder: DWH
+            pitch:
+            - 1536
+            - 250
+            - 250
+            - 1
+          n_outputs: 1
+          size: 14901316
+          files:
+            fastbev_m5_3d.ModelGraph.bin: bfad4020b9e4489129fac7775a1e6af2d8dad6419671103a7db2712247825c08
+            fastbev_m5_3d.ModelGraph.bin.txt: f9f55ecc3dc81ac44e66051fa8c3a246cb6d36961e4ed7f5a3b3e3d8443b4bd5
+            fastbev_m5_3d.meta: 3b5f1da389b2c7646c93dfc8285a434417bbd9cb310b382b53ae418f317a8c6a
+            fastbev_m5_3d.sdag.bin: 578804d6a626f010e8459e6babe998c733443fc5abe442edd1ce9aed9513a6bd
+            weights.bin: b74003f5098267d3ade99cfce039c8056d85567bec0e1254c583663289c51742
+          board_status: supported
