@@ -30,28 +30,28 @@ Paths in the scripts and configs are relative to `conversion/`; the export scrip
 
 ## Configs
 
-| Chip | Package | Config | Float model (`model_path`) | Shipped | Calibration input |
+| Platform | Package | Config | Float model (`model_path`) | Shipped | Calibration input |
 |-|-|-|-|-|-|
-| A1000 | `fastbev_m0_2d-a1000` | [configs/a1000/fastbev_m0_2d-a1000/bev3d.yaml](configs/a1000/fastbev_m0_2d-a1000/bev3d.yaml) | `./assets/fastbev_m0_2d/fastbev_m0_2d.onnx` | yes | random |
-| A1000 | `fastbev_m0_3d-a1000` | [configs/a1000/fastbev_m0_3d-a1000/bev3d.yaml](configs/a1000/fastbev_m0_3d-a1000/bev3d.yaml) | `./assets/fastbev_m0_3d/fastbev_m0_3d.onnx` | yes | random |
-| C1200 | `fastbev_m0_2d-c1200` | [configs/c1200/fastbev_m0_2d-c1200/bev3d.yaml](configs/c1200/fastbev_m0_2d-c1200/bev3d.yaml) | `./assets/fastbev_m0_2d/fastbev_m0_2d.onnx` | yes | random |
-| C1200 | `fastbev_m0_3d-c1200` | [configs/c1200/fastbev_m0_3d-c1200/bev3d.yaml](configs/c1200/fastbev_m0_3d-c1200/bev3d.yaml) | `./assets/fastbev_m0_3d/fastbev_m0_3d.onnx` | yes | random |
-| A1000 | `fastbev_m1_2d-a1000` | [configs/a1000/fastbev_m1_2d-a1000/bev3d.yaml](configs/a1000/fastbev_m1_2d-a1000/bev3d.yaml) | `./assets/fastbev_m1_2d/fastbev_m1_2d.onnx` | yes | random |
-| A1000 | `fastbev_m1_3d-a1000` | [configs/a1000/fastbev_m1_3d-a1000/bev3d.yaml](configs/a1000/fastbev_m1_3d-a1000/bev3d.yaml) | `./assets/fastbev_m1_3d/fastbev_m1_3d.onnx` | yes | random |
-| C1200 | `fastbev_m1_2d-c1200` | [configs/c1200/fastbev_m1_2d-c1200/bev3d.yaml](configs/c1200/fastbev_m1_2d-c1200/bev3d.yaml) | `./assets/fastbev_m1_2d/fastbev_m1_2d.onnx` | yes | random |
-| C1200 | `fastbev_m1_3d-c1200` | [configs/c1200/fastbev_m1_3d-c1200/bev3d.yaml](configs/c1200/fastbev_m1_3d-c1200/bev3d.yaml) | `./assets/fastbev_m1_3d/fastbev_m1_3d.onnx` | yes | random |
-| A1000 | `fastbev_m2_2d-a1000` | [configs/a1000/fastbev_m2_2d-a1000/bev3d.yaml](configs/a1000/fastbev_m2_2d-a1000/bev3d.yaml) | `./assets/fastbev_m2_2d/fastbev_m2_2d.onnx` | yes | random |
-| A1000 | `fastbev_m2_3d-a1000` | [configs/a1000/fastbev_m2_3d-a1000/bev3d.yaml](configs/a1000/fastbev_m2_3d-a1000/bev3d.yaml) | `./assets/fastbev_m2_3d/fastbev_m2_3d.onnx` | yes | random |
-| C1200 | `fastbev_m2_2d-c1200` | [configs/c1200/fastbev_m2_2d-c1200/bev3d.yaml](configs/c1200/fastbev_m2_2d-c1200/bev3d.yaml) | `./assets/fastbev_m2_2d/fastbev_m2_2d.onnx` | yes | random |
-| C1200 | `fastbev_m2_3d-c1200` | [configs/c1200/fastbev_m2_3d-c1200/bev3d.yaml](configs/c1200/fastbev_m2_3d-c1200/bev3d.yaml) | `./assets/fastbev_m2_3d/fastbev_m2_3d.onnx` | yes | random |
-| A1000 | `fastbev_m4_2d-a1000` | [configs/a1000/fastbev_m4_2d-a1000/bev3d.yaml](configs/a1000/fastbev_m4_2d-a1000/bev3d.yaml) | `./assets/fastbev_m4_2d/fastbev_m4_2d.onnx` | yes | random |
-| A1000 | `fastbev_m4_3d-a1000` | [configs/a1000/fastbev_m4_3d-a1000/bev3d.yaml](configs/a1000/fastbev_m4_3d-a1000/bev3d.yaml) | `./assets/fastbev_m4_3d/fastbev_m4_3d.onnx` | yes | random |
-| C1200 | `fastbev_m4_2d-c1200` | [configs/c1200/fastbev_m4_2d-c1200/bev3d.yaml](configs/c1200/fastbev_m4_2d-c1200/bev3d.yaml) | `./assets/fastbev_m4_2d/fastbev_m4_2d.onnx` | yes | random |
-| C1200 | `fastbev_m4_3d-c1200` | [configs/c1200/fastbev_m4_3d-c1200/bev3d.yaml](configs/c1200/fastbev_m4_3d-c1200/bev3d.yaml) | `./assets/fastbev_m4_3d/fastbev_m4_3d.onnx` | yes | random |
-| A1000 | `fastbev_m5_2d-a1000` | [configs/a1000/fastbev_m5_2d-a1000/bev3d.yaml](configs/a1000/fastbev_m5_2d-a1000/bev3d.yaml) | `./assets/fastbev_m5_2d/fastbev_m5_2d.onnx` | yes | random |
-| A1000 | `fastbev_m5_3d-a1000` | [configs/a1000/fastbev_m5_3d-a1000/bev3d.yaml](configs/a1000/fastbev_m5_3d-a1000/bev3d.yaml) | `./assets/fastbev_m5_3d/fastbev_m5_3d.onnx` | yes | random |
-| C1200 | `fastbev_m5_2d-c1200` | [configs/c1200/fastbev_m5_2d-c1200/bev3d.yaml](configs/c1200/fastbev_m5_2d-c1200/bev3d.yaml) | `./assets/fastbev_m5_2d/fastbev_m5_2d.onnx` | yes | random |
-| C1200 | `fastbev_m5_3d-c1200` | [configs/c1200/fastbev_m5_3d-c1200/bev3d.yaml](configs/c1200/fastbev_m5_3d-c1200/bev3d.yaml) | `./assets/fastbev_m5_3d/fastbev_m5_3d.onnx` | yes | random |
+| NX-3000-D008-M | `fastbev_m0_2d-a1000` | [configs/a1000/fastbev_m0_2d-a1000/bev3d.yaml](configs/a1000/fastbev_m0_2d-a1000/bev3d.yaml) | `./assets/fastbev_m0_2d/fastbev_m0_2d.onnx` | yes | random |
+| NX-3000-D008-M | `fastbev_m0_3d-a1000` | [configs/a1000/fastbev_m0_3d-a1000/bev3d.yaml](configs/a1000/fastbev_m0_3d-a1000/bev3d.yaml) | `./assets/fastbev_m0_3d/fastbev_m0_3d.onnx` | yes | random |
+| NX-5000-D016-M | `fastbev_m0_2d-c1200` | [configs/c1200/fastbev_m0_2d-c1200/bev3d.yaml](configs/c1200/fastbev_m0_2d-c1200/bev3d.yaml) | `./assets/fastbev_m0_2d/fastbev_m0_2d.onnx` | yes | random |
+| NX-5000-D016-M | `fastbev_m0_3d-c1200` | [configs/c1200/fastbev_m0_3d-c1200/bev3d.yaml](configs/c1200/fastbev_m0_3d-c1200/bev3d.yaml) | `./assets/fastbev_m0_3d/fastbev_m0_3d.onnx` | yes | random |
+| NX-3000-D008-M | `fastbev_m1_2d-a1000` | [configs/a1000/fastbev_m1_2d-a1000/bev3d.yaml](configs/a1000/fastbev_m1_2d-a1000/bev3d.yaml) | `./assets/fastbev_m1_2d/fastbev_m1_2d.onnx` | yes | random |
+| NX-3000-D008-M | `fastbev_m1_3d-a1000` | [configs/a1000/fastbev_m1_3d-a1000/bev3d.yaml](configs/a1000/fastbev_m1_3d-a1000/bev3d.yaml) | `./assets/fastbev_m1_3d/fastbev_m1_3d.onnx` | yes | random |
+| NX-5000-D016-M | `fastbev_m1_2d-c1200` | [configs/c1200/fastbev_m1_2d-c1200/bev3d.yaml](configs/c1200/fastbev_m1_2d-c1200/bev3d.yaml) | `./assets/fastbev_m1_2d/fastbev_m1_2d.onnx` | yes | random |
+| NX-5000-D016-M | `fastbev_m1_3d-c1200` | [configs/c1200/fastbev_m1_3d-c1200/bev3d.yaml](configs/c1200/fastbev_m1_3d-c1200/bev3d.yaml) | `./assets/fastbev_m1_3d/fastbev_m1_3d.onnx` | yes | random |
+| NX-3000-D008-M | `fastbev_m2_2d-a1000` | [configs/a1000/fastbev_m2_2d-a1000/bev3d.yaml](configs/a1000/fastbev_m2_2d-a1000/bev3d.yaml) | `./assets/fastbev_m2_2d/fastbev_m2_2d.onnx` | yes | random |
+| NX-3000-D008-M | `fastbev_m2_3d-a1000` | [configs/a1000/fastbev_m2_3d-a1000/bev3d.yaml](configs/a1000/fastbev_m2_3d-a1000/bev3d.yaml) | `./assets/fastbev_m2_3d/fastbev_m2_3d.onnx` | yes | random |
+| NX-5000-D016-M | `fastbev_m2_2d-c1200` | [configs/c1200/fastbev_m2_2d-c1200/bev3d.yaml](configs/c1200/fastbev_m2_2d-c1200/bev3d.yaml) | `./assets/fastbev_m2_2d/fastbev_m2_2d.onnx` | yes | random |
+| NX-5000-D016-M | `fastbev_m2_3d-c1200` | [configs/c1200/fastbev_m2_3d-c1200/bev3d.yaml](configs/c1200/fastbev_m2_3d-c1200/bev3d.yaml) | `./assets/fastbev_m2_3d/fastbev_m2_3d.onnx` | yes | random |
+| NX-3000-D008-M | `fastbev_m4_2d-a1000` | [configs/a1000/fastbev_m4_2d-a1000/bev3d.yaml](configs/a1000/fastbev_m4_2d-a1000/bev3d.yaml) | `./assets/fastbev_m4_2d/fastbev_m4_2d.onnx` | yes | random |
+| NX-3000-D008-M | `fastbev_m4_3d-a1000` | [configs/a1000/fastbev_m4_3d-a1000/bev3d.yaml](configs/a1000/fastbev_m4_3d-a1000/bev3d.yaml) | `./assets/fastbev_m4_3d/fastbev_m4_3d.onnx` | yes | random |
+| NX-5000-D016-M | `fastbev_m4_2d-c1200` | [configs/c1200/fastbev_m4_2d-c1200/bev3d.yaml](configs/c1200/fastbev_m4_2d-c1200/bev3d.yaml) | `./assets/fastbev_m4_2d/fastbev_m4_2d.onnx` | yes | random |
+| NX-5000-D016-M | `fastbev_m4_3d-c1200` | [configs/c1200/fastbev_m4_3d-c1200/bev3d.yaml](configs/c1200/fastbev_m4_3d-c1200/bev3d.yaml) | `./assets/fastbev_m4_3d/fastbev_m4_3d.onnx` | yes | random |
+| NX-3000-D008-M | `fastbev_m5_2d-a1000` | [configs/a1000/fastbev_m5_2d-a1000/bev3d.yaml](configs/a1000/fastbev_m5_2d-a1000/bev3d.yaml) | `./assets/fastbev_m5_2d/fastbev_m5_2d.onnx` | yes | random |
+| NX-3000-D008-M | `fastbev_m5_3d-a1000` | [configs/a1000/fastbev_m5_3d-a1000/bev3d.yaml](configs/a1000/fastbev_m5_3d-a1000/bev3d.yaml) | `./assets/fastbev_m5_3d/fastbev_m5_3d.onnx` | yes | random |
+| NX-5000-D016-M | `fastbev_m5_2d-c1200` | [configs/c1200/fastbev_m5_2d-c1200/bev3d.yaml](configs/c1200/fastbev_m5_2d-c1200/bev3d.yaml) | `./assets/fastbev_m5_2d/fastbev_m5_2d.onnx` | yes | random |
+| NX-5000-D016-M | `fastbev_m5_3d-c1200` | [configs/c1200/fastbev_m5_3d-c1200/bev3d.yaml](configs/c1200/fastbev_m5_3d-c1200/bev3d.yaml) | `./assets/fastbev_m5_3d/fastbev_m5_3d.onnx` | yes | random |
 
 ## Input format
 

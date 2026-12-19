@@ -1,6 +1,6 @@
 # Fast-BEV · `fastbev_m5_3d-c1200`
 
-Multi-camera 3D detection · NX-5 (C1200) · BSTNNX `8.3.1-de1720ad` · model `fastbev_m5` · part 2 of 2 (`3d`)
+Multi-camera 3D detection · NX-5000-D016-M · BSTNNX `8.3.1-de1720ad` · model `fastbev_m5` · part 2 of 2 (`3d`)
 
 Parts in execution order: [`fastbev_m5_2d-c1200`](../../../benchmarks/c1200/fastbev_m5_2d-c1200/bev3d.md) → **`fastbev_m5_3d-c1200`**
 
@@ -8,7 +8,7 @@ Parts in execution order: [`fastbev_m5_2d-c1200`](../../../benchmarks/c1200/fast
 
 | Item | Value |
 |---|---|
-| Board | Aura · NX-5 (C1200) |
+| Board | NX-5000-D016-M |
 | System | BST OS `V2.1.1_20261210-224245_391612`, kernel `6.1.64-rt17` |
 | Runtime | libbsnnrt `0.13.0`, bstnpu `0.2.3`, firmware `master-v8.0.0`, auto engine |
 | Tool | `tools/bench/bsnn_bench` (native C++17 build) |

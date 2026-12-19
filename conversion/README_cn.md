@@ -30,28 +30,28 @@ bstnnx_run --config configs/a1000/fastbev_m0_3d-a1000/bev3d.yaml
 
 ## 编译配置
 
-| 芯片 | 包目录 | 配置 | 浮点模型（`model_path`） | 随附 | 校准输入 |
+| 平台 | 包目录 | 配置 | 浮点模型（`model_path`） | 随附 | 校准输入 |
 |-|-|-|-|-|-|
-| A1000 | `fastbev_m0_2d-a1000` | [configs/a1000/fastbev_m0_2d-a1000/bev3d.yaml](configs/a1000/fastbev_m0_2d-a1000/bev3d.yaml) | `./assets/fastbev_m0_2d/fastbev_m0_2d.onnx` | 是 | 随机 |
-| A1000 | `fastbev_m0_3d-a1000` | [configs/a1000/fastbev_m0_3d-a1000/bev3d.yaml](configs/a1000/fastbev_m0_3d-a1000/bev3d.yaml) | `./assets/fastbev_m0_3d/fastbev_m0_3d.onnx` | 是 | 随机 |
-| C1200 | `fastbev_m0_2d-c1200` | [configs/c1200/fastbev_m0_2d-c1200/bev3d.yaml](configs/c1200/fastbev_m0_2d-c1200/bev3d.yaml) | `./assets/fastbev_m0_2d/fastbev_m0_2d.onnx` | 是 | 随机 |
-| C1200 | `fastbev_m0_3d-c1200` | [configs/c1200/fastbev_m0_3d-c1200/bev3d.yaml](configs/c1200/fastbev_m0_3d-c1200/bev3d.yaml) | `./assets/fastbev_m0_3d/fastbev_m0_3d.onnx` | 是 | 随机 |
-| A1000 | `fastbev_m1_2d-a1000` | [configs/a1000/fastbev_m1_2d-a1000/bev3d.yaml](configs/a1000/fastbev_m1_2d-a1000/bev3d.yaml) | `./assets/fastbev_m1_2d/fastbev_m1_2d.onnx` | 是 | 随机 |
-| A1000 | `fastbev_m1_3d-a1000` | [configs/a1000/fastbev_m1_3d-a1000/bev3d.yaml](configs/a1000/fastbev_m1_3d-a1000/bev3d.yaml) | `./assets/fastbev_m1_3d/fastbev_m1_3d.onnx` | 是 | 随机 |
-| C1200 | `fastbev_m1_2d-c1200` | [configs/c1200/fastbev_m1_2d-c1200/bev3d.yaml](configs/c1200/fastbev_m1_2d-c1200/bev3d.yaml) | `./assets/fastbev_m1_2d/fastbev_m1_2d.onnx` | 是 | 随机 |
-| C1200 | `fastbev_m1_3d-c1200` | [configs/c1200/fastbev_m1_3d-c1200/bev3d.yaml](configs/c1200/fastbev_m1_3d-c1200/bev3d.yaml) | `./assets/fastbev_m1_3d/fastbev_m1_3d.onnx` | 是 | 随机 |
-| A1000 | `fastbev_m2_2d-a1000` | [configs/a1000/fastbev_m2_2d-a1000/bev3d.yaml](configs/a1000/fastbev_m2_2d-a1000/bev3d.yaml) | `./assets/fastbev_m2_2d/fastbev_m2_2d.onnx` | 是 | 随机 |
-| A1000 | `fastbev_m2_3d-a1000` | [configs/a1000/fastbev_m2_3d-a1000/bev3d.yaml](configs/a1000/fastbev_m2_3d-a1000/bev3d.yaml) | `./assets/fastbev_m2_3d/fastbev_m2_3d.onnx` | 是 | 随机 |
-| C1200 | `fastbev_m2_2d-c1200` | [configs/c1200/fastbev_m2_2d-c1200/bev3d.yaml](configs/c1200/fastbev_m2_2d-c1200/bev3d.yaml) | `./assets/fastbev_m2_2d/fastbev_m2_2d.onnx` | 是 | 随机 |
-| C1200 | `fastbev_m2_3d-c1200` | [configs/c1200/fastbev_m2_3d-c1200/bev3d.yaml](configs/c1200/fastbev_m2_3d-c1200/bev3d.yaml) | `./assets/fastbev_m2_3d/fastbev_m2_3d.onnx` | 是 | 随机 |
-| A1000 | `fastbev_m4_2d-a1000` | [configs/a1000/fastbev_m4_2d-a1000/bev3d.yaml](configs/a1000/fastbev_m4_2d-a1000/bev3d.yaml) | `./assets/fastbev_m4_2d/fastbev_m4_2d.onnx` | 是 | 随机 |
-| A1000 | `fastbev_m4_3d-a1000` | [configs/a1000/fastbev_m4_3d-a1000/bev3d.yaml](configs/a1000/fastbev_m4_3d-a1000/bev3d.yaml) | `./assets/fastbev_m4_3d/fastbev_m4_3d.onnx` | 是 | 随机 |
-| C1200 | `fastbev_m4_2d-c1200` | [configs/c1200/fastbev_m4_2d-c1200/bev3d.yaml](configs/c1200/fastbev_m4_2d-c1200/bev3d.yaml) | `./assets/fastbev_m4_2d/fastbev_m4_2d.onnx` | 是 | 随机 |
-| C1200 | `fastbev_m4_3d-c1200` | [configs/c1200/fastbev_m4_3d-c1200/bev3d.yaml](configs/c1200/fastbev_m4_3d-c1200/bev3d.yaml) | `./assets/fastbev_m4_3d/fastbev_m4_3d.onnx` | 是 | 随机 |
-| A1000 | `fastbev_m5_2d-a1000` | [configs/a1000/fastbev_m5_2d-a1000/bev3d.yaml](configs/a1000/fastbev_m5_2d-a1000/bev3d.yaml) | `./assets/fastbev_m5_2d/fastbev_m5_2d.onnx` | 是 | 随机 |
-| A1000 | `fastbev_m5_3d-a1000` | [configs/a1000/fastbev_m5_3d-a1000/bev3d.yaml](configs/a1000/fastbev_m5_3d-a1000/bev3d.yaml) | `./assets/fastbev_m5_3d/fastbev_m5_3d.onnx` | 是 | 随机 |
-| C1200 | `fastbev_m5_2d-c1200` | [configs/c1200/fastbev_m5_2d-c1200/bev3d.yaml](configs/c1200/fastbev_m5_2d-c1200/bev3d.yaml) | `./assets/fastbev_m5_2d/fastbev_m5_2d.onnx` | 是 | 随机 |
-| C1200 | `fastbev_m5_3d-c1200` | [configs/c1200/fastbev_m5_3d-c1200/bev3d.yaml](configs/c1200/fastbev_m5_3d-c1200/bev3d.yaml) | `./assets/fastbev_m5_3d/fastbev_m5_3d.onnx` | 是 | 随机 |
+| NX-3000-D008-M | `fastbev_m0_2d-a1000` | [configs/a1000/fastbev_m0_2d-a1000/bev3d.yaml](configs/a1000/fastbev_m0_2d-a1000/bev3d.yaml) | `./assets/fastbev_m0_2d/fastbev_m0_2d.onnx` | 是 | 随机 |
+| NX-3000-D008-M | `fastbev_m0_3d-a1000` | [configs/a1000/fastbev_m0_3d-a1000/bev3d.yaml](configs/a1000/fastbev_m0_3d-a1000/bev3d.yaml) | `./assets/fastbev_m0_3d/fastbev_m0_3d.onnx` | 是 | 随机 |
+| NX-5000-D016-M | `fastbev_m0_2d-c1200` | [configs/c1200/fastbev_m0_2d-c1200/bev3d.yaml](configs/c1200/fastbev_m0_2d-c1200/bev3d.yaml) | `./assets/fastbev_m0_2d/fastbev_m0_2d.onnx` | 是 | 随机 |
+| NX-5000-D016-M | `fastbev_m0_3d-c1200` | [configs/c1200/fastbev_m0_3d-c1200/bev3d.yaml](configs/c1200/fastbev_m0_3d-c1200/bev3d.yaml) | `./assets/fastbev_m0_3d/fastbev_m0_3d.onnx` | 是 | 随机 |
+| NX-3000-D008-M | `fastbev_m1_2d-a1000` | [configs/a1000/fastbev_m1_2d-a1000/bev3d.yaml](configs/a1000/fastbev_m1_2d-a1000/bev3d.yaml) | `./assets/fastbev_m1_2d/fastbev_m1_2d.onnx` | 是 | 随机 |
+| NX-3000-D008-M | `fastbev_m1_3d-a1000` | [configs/a1000/fastbev_m1_3d-a1000/bev3d.yaml](configs/a1000/fastbev_m1_3d-a1000/bev3d.yaml) | `./assets/fastbev_m1_3d/fastbev_m1_3d.onnx` | 是 | 随机 |
+| NX-5000-D016-M | `fastbev_m1_2d-c1200` | [configs/c1200/fastbev_m1_2d-c1200/bev3d.yaml](configs/c1200/fastbev_m1_2d-c1200/bev3d.yaml) | `./assets/fastbev_m1_2d/fastbev_m1_2d.onnx` | 是 | 随机 |
+| NX-5000-D016-M | `fastbev_m1_3d-c1200` | [configs/c1200/fastbev_m1_3d-c1200/bev3d.yaml](configs/c1200/fastbev_m1_3d-c1200/bev3d.yaml) | `./assets/fastbev_m1_3d/fastbev_m1_3d.onnx` | 是 | 随机 |
+| NX-3000-D008-M | `fastbev_m2_2d-a1000` | [configs/a1000/fastbev_m2_2d-a1000/bev3d.yaml](configs/a1000/fastbev_m2_2d-a1000/bev3d.yaml) | `./assets/fastbev_m2_2d/fastbev_m2_2d.onnx` | 是 | 随机 |
+| NX-3000-D008-M | `fastbev_m2_3d-a1000` | [configs/a1000/fastbev_m2_3d-a1000/bev3d.yaml](configs/a1000/fastbev_m2_3d-a1000/bev3d.yaml) | `./assets/fastbev_m2_3d/fastbev_m2_3d.onnx` | 是 | 随机 |
+| NX-5000-D016-M | `fastbev_m2_2d-c1200` | [configs/c1200/fastbev_m2_2d-c1200/bev3d.yaml](configs/c1200/fastbev_m2_2d-c1200/bev3d.yaml) | `./assets/fastbev_m2_2d/fastbev_m2_2d.onnx` | 是 | 随机 |
+| NX-5000-D016-M | `fastbev_m2_3d-c1200` | [configs/c1200/fastbev_m2_3d-c1200/bev3d.yaml](configs/c1200/fastbev_m2_3d-c1200/bev3d.yaml) | `./assets/fastbev_m2_3d/fastbev_m2_3d.onnx` | 是 | 随机 |
+| NX-3000-D008-M | `fastbev_m4_2d-a1000` | [configs/a1000/fastbev_m4_2d-a1000/bev3d.yaml](configs/a1000/fastbev_m4_2d-a1000/bev3d.yaml) | `./assets/fastbev_m4_2d/fastbev_m4_2d.onnx` | 是 | 随机 |
+| NX-3000-D008-M | `fastbev_m4_3d-a1000` | [configs/a1000/fastbev_m4_3d-a1000/bev3d.yaml](configs/a1000/fastbev_m4_3d-a1000/bev3d.yaml) | `./assets/fastbev_m4_3d/fastbev_m4_3d.onnx` | 是 | 随机 |
+| NX-5000-D016-M | `fastbev_m4_2d-c1200` | [configs/c1200/fastbev_m4_2d-c1200/bev3d.yaml](configs/c1200/fastbev_m4_2d-c1200/bev3d.yaml) | `./assets/fastbev_m4_2d/fastbev_m4_2d.onnx` | 是 | 随机 |
+| NX-5000-D016-M | `fastbev_m4_3d-c1200` | [configs/c1200/fastbev_m4_3d-c1200/bev3d.yaml](configs/c1200/fastbev_m4_3d-c1200/bev3d.yaml) | `./assets/fastbev_m4_3d/fastbev_m4_3d.onnx` | 是 | 随机 |
+| NX-3000-D008-M | `fastbev_m5_2d-a1000` | [configs/a1000/fastbev_m5_2d-a1000/bev3d.yaml](configs/a1000/fastbev_m5_2d-a1000/bev3d.yaml) | `./assets/fastbev_m5_2d/fastbev_m5_2d.onnx` | 是 | 随机 |
+| NX-3000-D008-M | `fastbev_m5_3d-a1000` | [configs/a1000/fastbev_m5_3d-a1000/bev3d.yaml](configs/a1000/fastbev_m5_3d-a1000/bev3d.yaml) | `./assets/fastbev_m5_3d/fastbev_m5_3d.onnx` | 是 | 随机 |
+| NX-5000-D016-M | `fastbev_m5_2d-c1200` | [configs/c1200/fastbev_m5_2d-c1200/bev3d.yaml](configs/c1200/fastbev_m5_2d-c1200/bev3d.yaml) | `./assets/fastbev_m5_2d/fastbev_m5_2d.onnx` | 是 | 随机 |
+| NX-5000-D016-M | `fastbev_m5_3d-c1200` | [configs/c1200/fastbev_m5_3d-c1200/bev3d.yaml](configs/c1200/fastbev_m5_3d-c1200/bev3d.yaml) | `./assets/fastbev_m5_3d/fastbev_m5_3d.onnx` | 是 | 随机 |
 
 ## 输入格式
 
